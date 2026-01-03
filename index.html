@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImmoIA - Boostez votre Agence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #2563eb, #0ea5e9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-robot text-blue-600 text-xl"></i>
+                    <span class="font-bold text-lg">Immo<span class="text-blue-600">IA</span></span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#solutions" class="text-gray-600 hover:text-gray-900 text-sm font-medium">Nos Agents</a>
+                    <a href="#resultats" class="text-gray-600 hover:text-gray-900 text-sm font-medium">Résultats</a>
+                    <a href="#contact"
+                        class="bg-blue-600 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-blue-700">
+                        Demander une démo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-white py-20">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                L'Intelligence Artificielle<br>
+                au service de <span class="gradient-text">votre performance immobilière</span>
+            </h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Ne perdez plus de temps sur les tâches répétitives. Nos agents IA automatisent votre prospection,
+                votre marketing et votre gestion pour vous concentrer sur l'essentiel : la signature.
+            </p>
+            <a href="#solutions"
+                class="inline-block bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700">
+                Découvrir nos 4 Agents
+            </a>
+        </div>
+    </header>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="bg-gray-50 py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Nos Solutions Business</h2>
+                <p class="text-lg text-gray-600">Choisissez l'agent qui va transformer votre quotidien.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Agent Community Manager -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 card-hover">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-blue-50 p-3 rounded-lg">
+                            <i class="fa-solid fa-share-nodes text-blue-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">L'Agent Community Manager</h3>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-red-600 uppercase mb-2">Le Problème</h4>
+                        <p class="text-gray-600 text-sm">
+                            Vous devez publier tous les jours pour exister, mais vous n'avez pas le temps.
+                            Résultat : 1 post par semaine quand on y pense.
+                        </p>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-blue-600 uppercase mb-2">La Solution IA</h4>
+                        <p class="text-gray-600 text-sm">
+                            Détection d'actus locales, création automatique de textes et visuels, publication
+                            aux meilleures heures sur FB, Insta & LinkedIn.
+                        </p>
+                    </div>
+
+                    <div class="bg-green-50 border border-green-100 rounded-lg p-4">
+                        <h4 class="font-semibold text-green-800 mb-3 text-sm">Résultats chiffrés</h4>
+                        <ul class="space-y-2 text-sm text-green-900">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span><strong>+300% de visibilité</strong> sur les réseaux</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span>Gain de <strong>5h par semaine</strong> pour l'agent</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Agent Réceptionniste -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 card-hover">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-purple-50 p-3 rounded-lg">
+                            <i class="fa-solid fa-headset text-purple-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">L'Agent Réceptionniste 24/7</h3>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-red-600 uppercase mb-2">Le Problème</h4>
+                        <p class="text-gray-600 text-sm">
+                            30% des appels ratés le soir ou le weekend. Les clients impatients partent
+                            voir la concurrence en 5 minutes.
+                        </p>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-purple-600 uppercase mb-2">La Solution IA</h4>
+                        <p class="text-gray-600 text-sm">
+                            Réponse instantanée SMS/WhatsApp, qualification du budget et prise de RDV
+                            automatique dans votre agenda.
+                        </p>
+                    </div>
+
+                    <div class="bg-green-50 border border-green-100 rounded-lg p-4">
+                        <h4 class="font-semibold text-green-800 mb-3 text-sm">Résultats chiffrés</h4>
+                        <ul class="space-y-2 text-sm text-green-900">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span><strong>+40% de RDV qualifiés</strong> (fini les touristes)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span>Réponse en <strong>moins de 2 minutes</strong>, 24h/24</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Agent Copywriter -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 card-hover">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-orange-50 p-3 rounded-lg">
+                            <i class="fa-solid fa-pen-nib text-orange-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">L'Agent Copywriter</h3>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-red-600 uppercase mb-2">Le Problème</h4>
+                        <p class="text-gray-600 text-sm">
+                            Les annonces se ressemblent toutes ("Grand salon, 3 chambres...") et le
+                            taux de clic stagne.
+                        </p>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-orange-600 uppercase mb-2">La Solution IA</h4>
+                        <p class="text-gray-600 text-sm">
+                            Analyse photo, rédaction émotionnelle et SEO en 10s. Création de versions
+                            ciblées (Investisseur vs Jeune couple).
+                        </p>
+                    </div>
+
+                    <div class="bg-green-50 border border-green-100 rounded-lg p-4">
+                        <h4 class="font-semibold text-green-800 mb-3 text-sm">Résultats chiffrés</h4>
+                        <ul class="space-y-2 text-sm text-green-900">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span><strong>+25% de clics</strong> grâce aux titres accrocheurs</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span>Délai de vente réduit de <strong>15 jours</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Agent Relanceur -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8 card-hover">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="bg-teal-50 p-3 rounded-lg">
+                            <i class="fa-solid fa-rotate-right text-teal-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">L'Agent Relanceur</h3>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-red-600 uppercase mb-2">Le Problème</h4>
+                        <p class="text-gray-600 text-sm">
+                            Des milliers d'anciens contacts dorment dans votre logiciel. Valeur actuelle : 0€.
+                        </p>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="text-sm font-semibold text-teal-600 uppercase mb-2">La Solution IA</h4>
+                        <p class="text-gray-600 text-sm">
+                            Scan de la base et envoi de messages ultra-personnalisés (ex: baisse des taux)
+                            pour réveiller les projets.
+                        </p>
+                    </div>
+
+                    <div class="bg-green-50 border border-green-100 rounded-lg p-4">
+                        <h4 class="font-semibold text-green-800 mb-3 text-sm">Résultats chiffrés</h4>
+                        <ul class="space-y-2 text-sm text-green-900">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span><strong>5 à 10 estimations/mois</strong> sur d'anciens leads</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-check text-green-600 mt-0.5 mr-2 text-xs"></i>
+                                <span>Coût d'acquisition client : <strong>0€</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-blue-600 py-16" id="contact">
+        <div class="max-w-4xl mx-auto px-6 text-center text-white">
+            <h2 class="text-3xl font-bold mb-4">Prêt à moderniser votre agence ?</h2>
+            <p class="text-lg mb-8 opacity-90">
+                L'IA ne remplace pas l'humain, elle le libère. Gagnez vos premières heures dès la semaine prochaine.
+            </p>
+            <button class="bg-white text-blue-600 font-semibold py-3 px-8 rounded-lg hover:bg-gray-50">
+                Prendre rendez-vous pour une démo
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center text-sm">
+            <p>&copy; 2026 ImmoIA. Tous droits réservés. L'IA au service de l'Immobilier.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
